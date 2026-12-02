@@ -1,21 +1,21 @@
 # Lenguajes del perfil
 
-Consulta: 15 de octubre de 2026. Los porcentajes corresponden a esa fecha.
+Consulta: 2 de diciembre de 2026. Los porcentajes corresponden a esa fecha.
 
-Bytes de archivos fuente en 29 repositorios no vacíos. Se incluyen forks. Se excluyen node_modules, vendor, dist, build, .next, .gradle, entornos virtuales, coverage, __pycache__, archivos .min.js/.min.css, declaraciones .d.ts y dos migraciones SQL de datos semilla. TypeScript incluye TSX y JavaScript incluye JSX, MJS y CJS. Solo se cuentan las ocho familias de extensiones de la tabla.
+Bytes de archivos fuente en las ramas predeterminadas de 32 repositorios no vacíos de la cuenta, de un total de 33 (20 públicos y 13 privados). Se incluyen forks. Se excluyen node_modules, vendor, dist, build, .next, .gradle, entornos virtuales, coverage, __pycache__, archivos .min.js/.min.css, declaraciones .d.ts y dos migraciones SQL de datos semilla. TypeScript incluye TSX y JavaScript incluye JSX, MJS y CJS. Solo se cuentan las ocho familias de extensiones de la tabla.
 
 Es un recuento por extensión y tamaño, no el clasificador Linguist de GitHub. No mide competencia ni atribuye todo el código a una sola persona. Los repositorios vacíos no aportan bytes.
 
 | Lenguaje | Bytes | Porcentaje |
 | --- | ---: | ---: |
-| TypeScript | 1,137,089 | 41.48% |
-| Python | 527,575 | 19.24% |
-| JavaScript | 385,101 | 14.05% |
-| Java | 360,928 | 13.17% |
-| Kotlin | 193,600 | 7.06% |
-| CSS | 71,661 | 2.61% |
-| HTML | 51,844 | 1.89% |
-| SQL | 13,746 | 0.50% |
+| TypeScript | 1,824,514 | 33.64% |
+| Java | 1,767,458 | 32.59% |
+| Python | 545,039 | 10.05% |
+| JavaScript | 384,554 | 7.09% |
+| HTML | 327,499 | 6.04% |
+| SQL | 273,796 | 5.05% |
+| Kotlin | 228,609 | 4.22% |
+| CSS | 71,661 | 1.32% |
 
 Las tecnologías del bloque superior se confirmaron en manifiestos, documentación y estructura de proyectos públicos y privados. La presencia de una dependencia no indica un nivel de dominio. Los nombres, rutas y contenidos de proyectos privados no se publican en este diseño.
 
