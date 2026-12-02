@@ -23,8 +23,8 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.gif" />
-  <img src="./assets/languages-light.gif" width="100%" alt="Lenguajes por bytes de código fuente en proyectos públicos y privados." />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-2026-12-dark.gif" />
+  <img src="./assets/languages-2026-12-light.gif" width="100%" alt="Lenguajes por bytes de código fuente en proyectos públicos y privados." />
 </picture>
 
 <br />
