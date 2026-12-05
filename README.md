@@ -1,51 +1,56 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark.gif" />
-  <img src="./assets/intro-light.gif" width="100%" alt="Jefferson Ferre · Datos, desarrollo y automatización." />
-</picture>
+<p align="center">
+  <img src="./assets/profile-header.png" alt="" width="100%">
+</p>
 
-<br />
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/142380050?s=256" alt="Avatar de Jefferson Ferre en GitHub" width="112" height="112">
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.gif" />
-  <img src="./assets/stack-light.gif" width="100%" alt="Python, SQL, Power BI, PostgreSQL, TypeScript, React, FastAPI y Mapbox." />
-</picture>
+<h1 align="center">Jefferson Ferre</h1>
 
-<details>
-<summary>Ver más tecnologías</summary>
+<p align="center">
+  Desarrollo aplicaciones, automatizo flujos de datos y construyo visualizaciones para explorarlos.
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/extra-dark.svg" />
-  <img src="./assets/extra-light.svg" width="100%" alt="JavaScript, Java, Kotlin, HTML, CSS, Next.js, Flask, Spring Boot, Android, Tailwind, MySQL, pandas y Git." />
-</picture>
+<p align="center">
+  <a href="#proyectos">Proyectos</a> ·
+  <a href="#tecnologías">Tecnologías</a> ·
+  <a href="./LENGUAJES.md">Estadísticas de lenguajes</a>
+</p>
+
+## Proyectos
+
+<details open>
+<summary><strong>Bora Bora · Android y API REST</strong></summary>
+
+- [Aplicación móvil en Java](https://github.com/Dreyzen24/app-borabora-android-java)
+- [API REST en Kotlin](https://github.com/Dreyzen24/apirest-borabora-android-kotlin)
 
 </details>
 
-<br />
+<details>
+<summary><strong>Más proyectos Android</strong></summary>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-2026-12-dark.gif" />
-  <img src="./assets/languages-2026-12-light.gif" width="100%" alt="Lenguajes por bytes de código fuente en proyectos públicos y privados." />
-</picture>
+- [App Patitas](https://github.com/Dreyzen24/App_Patitas)
+- [Práctica de RecyclerView](https://github.com/Dreyzen24/pract_RecycleView)
+- [Práctica de navegación](https://github.com/Dreyzen24/Pract_NavigationView_Sem08)
 
-<br />
+</details>
 
-#### Redes
+[Ver todos mis repositorios públicos ↗](https://github.com/Dreyzen24?tab=repositories)
 
-<!-- Instagram: envuelve el siguiente picture con <a href="TU_ENLACE_REAL"> ... </a> al disponer de tu URL. -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/instagram-dark.gif" />
-  <img src="./assets/instagram-light.gif" width="130" alt="Instagram · enlace pendiente" />
-</picture>
-&nbsp;
-<!-- LinkedIn: envuelve el siguiente picture con <a href="TU_ENLACE_REAL"> ... </a> al disponer de tu URL. -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-dark.gif" />
-  <img src="./assets/linkedin-light.gif" width="130" alt="LinkedIn · enlace pendiente" />
-</picture>
-&nbsp;
-<!-- Discord: envuelve el siguiente picture con <a href="TU_ENLACE_REAL"> ... </a> al disponer de tu URL. -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/discord-dark.gif" />
-  <img src="./assets/discord-light.gif" width="130" alt="Discord · enlace pendiente" />
-</picture>
-&nbsp;
+## Tecnologías
+
+| Área | Herramientas |
+| --- | --- |
+| Datos y automatización | Python, pandas, SQL, PostgreSQL |
+| Visualización | Power BI, Mapbox |
+| Desarrollo web | TypeScript, React, Next.js, FastAPI |
+| Desarrollo móvil | Android, Kotlin, Java |
+
+<details>
+<summary><strong>Más herramientas</strong></summary>
+
+JavaScript, HTML, CSS, Tailwind, Flask, Spring Boot, MySQL y Git.
+
+</details>
