@@ -1,56 +1,49 @@
 <p align="center">
-  <img src="./assets/profile-header.png" alt="" width="100%">
+  <img src="./assets/perfil-jf.gif" width="100%" alt="Jefferson Ferre · Datos, desarrollo y automatización">
 </p>
 
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/142380050?s=256" alt="Avatar de Jefferson Ferre en GitHub" width="112" height="112">
+  <img src="https://avatars.githubusercontent.com/u/142380050?s=256" alt="Avatar de Jefferson Ferre en GitHub" width="104" height="104">
 </p>
-
-<h1 align="center">Jefferson Ferre</h1>
-
-<p align="center">
-  Desarrollo aplicaciones, automatizo flujos de datos y construyo visualizaciones para explorarlos.
-</p>
-
-<p align="center">
-  <a href="#proyectos">Proyectos</a> ·
-  <a href="#tecnologías">Tecnologías</a> ·
-  <a href="./LENGUAJES.md">Estadísticas de lenguajes</a>
-</p>
-
-## Proyectos
-
-<details open>
-<summary><strong>Bora Bora · Android y API REST</strong></summary>
-
-- [Aplicación móvil en Java](https://github.com/Dreyzen24/app-borabora-android-java)
-- [API REST en Kotlin](https://github.com/Dreyzen24/apirest-borabora-android-kotlin)
-
-</details>
-
-<details>
-<summary><strong>Más proyectos Android</strong></summary>
-
-- [App Patitas](https://github.com/Dreyzen24/App_Patitas)
-- [Práctica de RecyclerView](https://github.com/Dreyzen24/pract_RecycleView)
-- [Práctica de navegación](https://github.com/Dreyzen24/Pract_NavigationView_Sem08)
-
-</details>
-
-[Ver todos mis repositorios públicos ↗](https://github.com/Dreyzen24?tab=repositories)
 
 ## Tecnologías
 
-| Área | Herramientas |
-| --- | --- |
-| Datos y automatización | Python, pandas, SQL, PostgreSQL |
-| Visualización | Power BI, Mapbox |
-| Desarrollo web | TypeScript, React, Next.js, FastAPI |
-| Desarrollo móvil | Android, Kotlin, Java |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.gif">
+  <img src="./assets/stack-light.gif" width="100%" alt="Python, SQL, Power BI, PostgreSQL, TypeScript, React, FastAPI y Mapbox">
+</picture>
 
 <details>
-<summary><strong>Más herramientas</strong></summary>
+<summary><strong>Explorar más tecnologías</strong></summary>
 
-JavaScript, HTML, CSS, Tailwind, Flask, Spring Boot, MySQL y Git.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/extra-dark.svg">
+  <img src="./assets/extra-light.svg" width="100%" alt="JavaScript, Java, Kotlin, HTML, CSS, Next.js, Flask, Spring Boot, Android, Tailwind, MySQL, pandas y Git">
+</picture>
 
 </details>
+
+## Proyectos
+
+<p align="center">
+  <a href="https://github.com/Dreyzen24/app-borabora-android-java"><img src="./assets/bora-android.png" width="47%" alt="Abrir Bora Bora, aplicación Android en Java"></a>
+  <a href="https://github.com/Dreyzen24/apirest-borabora-android-kotlin"><img src="./assets/bora-api.png" width="47%" alt="Abrir API REST de Bora Bora en Kotlin"></a>
+</p>
+
+<details>
+<summary><strong>Explorar más proyectos</strong></summary>
+
+- [App Patitas](https://github.com/Dreyzen24/App_Patitas)
+- [Práctica de RecyclerView](https://github.com/Dreyzen24/pract_RecycleView)
+- [Todos mis repositorios públicos](https://github.com/Dreyzen24?tab=repositories)
+
+</details>
+
+## Lenguajes
+
+<a href="./LENGUAJES.md">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-2026-12-dark.gif">
+    <img src="./assets/languages-2026-12-light.gif" width="100%" alt="Ver porcentajes y metodología del recuento de lenguajes">
+  </picture>
+</a>
