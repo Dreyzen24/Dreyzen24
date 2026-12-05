@@ -1,36 +1,39 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/marca-jferre.webp">
-    <img src="./assets/marca-jferre-motion.webp" width="68%" alt="jferre-dev">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="./assets/cabecera-jf-dark.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/cabecera-jf-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cabecera-jf-dark.webp">
+  <img src="./assets/cabecera-jf-light.webp" width="100%" alt="jferre-dev · Jefferson Ferre · Datos, Desarrollo y Automatización">
+</picture>
 
-<p align="center"><strong>Jefferson Ferre</strong><br>Datos · Desarrollo · Automatización</p>
+---
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/areas-jferre-dark.png">
-    <img src="./assets/areas-jferre-light.png" width="100%" alt="Datos con Python, SQL, PostgreSQL y pandas. Visualización con Power BI y Mapbox. Desarrollo con TypeScript, React, FastAPI y Kotlin.">
-  </picture>
-</p>
-
-<details>
-<summary><strong>Explorar herramientas</strong></summary>
-
-<p>JavaScript · Java · Android · Next.js · Flask · Spring Boot · HTML · CSS · Tailwind · MySQL · Git</p>
-
-</details>
-
-<details>
-<summary><strong>Ver lenguajes por uso</strong></summary>
+<details open>
+<summary><strong>Lenguajes</strong></summary>
 
 <a href="./LENGUAJES.md">
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/languages-dark.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/languages-light.png">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-2026-12-dark.gif">
-    <img src="./assets/languages-2026-12-light.gif" width="100%" alt="Ver porcentajes y metodología del recuento de lenguajes">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/lenguajes-jf-dark.png">
+    <img src="./assets/lenguajes-jf-light.png" width="100%" alt="Distribución de lenguajes. Abrir porcentajes y metodología.">
   </picture>
 </a>
+
+</details>
+
+---
+
+<details open>
+<summary><strong>Tecnologías</strong></summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="./assets/stack-dark.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/stack-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.gif">
+  <img src="./assets/stack-light.gif" width="100%" alt="Tecnologías principales: Python, SQL, Power BI, PostgreSQL, TypeScript, React, FastAPI y Mapbox">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/extra-dark.svg">
+  <img src="./assets/extra-light.svg" width="100%" alt="JavaScript, Java, Kotlin, HTML y CSS, Next.js, Flask, Spring Boot, Android, Tailwind, MySQL, pandas y Git">
+</picture>
 
 </details>
