@@ -1,20 +1,37 @@
-<p align="center">
-  <img src="./assets/perfil-jf.gif" width="100%" alt="Jefferson Ferre · Datos, desarrollo y automatización">
-</p>
+<details open>
+<summary>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/jferre-cover.webp">
+    <img src="./assets/jferre-cover-motion.webp" width="100%" alt="jferre-dev · Búho de neón cian y violeta">
+  </picture>
+  <strong>Explorar perfil de Jefferson Ferre</strong>
+</summary>
 
-<p align="center">
-  <img src="https://avatars.githubusercontent.com/u/142380050?s=256" alt="Avatar de Jefferson Ferre en GitHub" width="104" height="104">
-</p>
+<p>Datos · Desarrollo · Automatización</p>
 
-## Tecnologías
+<details open>
+<summary><strong>Lenguajes</strong></summary>
+
+<a href="./LENGUAJES.md">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/languages-dark.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/languages-light.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-2026-12-dark.gif">
+    <img src="./assets/languages-2026-12-light.gif" width="100%" alt="Ver porcentajes y metodología del recuento de lenguajes">
+  </picture>
+</a>
+
+</details>
+
+<details>
+<summary><strong>Tecnologías</strong></summary>
 
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/stack-dark.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/stack-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.gif">
   <img src="./assets/stack-light.gif" width="100%" alt="Python, SQL, Power BI, PostgreSQL, TypeScript, React, FastAPI y Mapbox">
 </picture>
-
-<details>
-<summary><strong>Explorar más tecnologías</strong></summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/extra-dark.svg">
@@ -23,27 +40,4 @@
 
 </details>
 
-## Proyectos
-
-<p align="center">
-  <a href="https://github.com/Dreyzen24/app-borabora-android-java"><img src="./assets/bora-android.png" width="47%" alt="Abrir Bora Bora, aplicación Android en Java"></a>
-  <a href="https://github.com/Dreyzen24/apirest-borabora-android-kotlin"><img src="./assets/bora-api.png" width="47%" alt="Abrir API REST de Bora Bora en Kotlin"></a>
-</p>
-
-<details>
-<summary><strong>Explorar más proyectos</strong></summary>
-
-- [App Patitas](https://github.com/Dreyzen24/App_Patitas)
-- [Práctica de RecyclerView](https://github.com/Dreyzen24/pract_RecycleView)
-- [Todos mis repositorios públicos](https://github.com/Dreyzen24?tab=repositories)
-
 </details>
-
-## Lenguajes
-
-<a href="./LENGUAJES.md">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-2026-12-dark.gif">
-    <img src="./assets/languages-2026-12-light.gif" width="100%" alt="Ver porcentajes y metodología del recuento de lenguajes">
-  </picture>
-</a>
