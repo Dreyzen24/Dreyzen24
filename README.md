@@ -1,13 +1,15 @@
-<details open>
-<summary>
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/jferre-cover.webp">
-    <img src="./assets/jferre-cover-motion.webp" width="100%" alt="jferre-dev · Búho de neón cian y violeta">
-  </picture>
-  <strong>Explorar perfil de Jefferson Ferre</strong>
-</summary>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/buho-jferre.webp">
+  <img align="right" width="32%" src="./assets/buho-jferre-motion.webp" alt="Búho en cian y violeta de jferre-dev">
+</picture>
+
+<h1>jferre-dev</h1>
+
+<p><strong>Jefferson Ferre</strong></p>
 
 <p>Datos · Desarrollo · Automatización</p>
+
+<br clear="all">
 
 <details open>
 <summary><strong>Lenguajes</strong></summary>
@@ -37,7 +39,5 @@
   <source media="(prefers-color-scheme: dark)" srcset="./assets/extra-dark.svg">
   <img src="./assets/extra-light.svg" width="100%" alt="JavaScript, Java, Kotlin, HTML, CSS, Next.js, Flask, Spring Boot, Android, Tailwind, MySQL, pandas y Git">
 </picture>
-
-</details>
 
 </details>
